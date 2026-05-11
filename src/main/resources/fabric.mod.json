@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "eutierstagger",
+  "version": "1.0.0",
+  "name": "EUTiers Tagger",
+  "description": "Displays player tiers",
+  "authors": ["uiopka"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "minetierstagger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4"
+  }
+}
